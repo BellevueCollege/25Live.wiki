@@ -1,4 +1,3 @@
-
 <head>
     <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
 ">
@@ -196,8 +195,9 @@ s the data to 25Live.</li>
 </ul></li>
 </ul>
 <h2 id=3D"SBCTCUCPInterfaceImplementationProcess-InstallingtheInterface:">Installing the Interface:</h2>
-<p>Download Series25-SIS Interface v3.4from the software download page of knowledge25.collegenet.com</p>
-<p>Install the interface using these instructions: [Series25-SIS Interface v3.4 Installation Instructions](http://knowledge25.collegenet.com/display/Series25/Series25-SIS+Interface+v3.4+Installation+Instructions)</p>
+Download Series25-SIS Interface v3.4 from the [Software  Downloads](http://knowledge25.collegenet.com/display/Series25/Software+Downloads)
+ page of http://knowledge25.collegenet.com
+Install the interface using these instructions: [Series25-SIS Interface v3.4 Installation Instructions](http://knowledge25.collegenet.com/display/Series25/Series25-SIS+Interface+v3.4+Installation+Instructions)
 These values are specific to UCP schools</h5>
 <ol>
 <li>Enter WebServices URL</li>
@@ -227,21 +227,21 @@ cess-ProcessingOption:">Processing Option:</h4>
 <p style=3D"margin-left: 60.0px;">GET_INSTRUCTOR: ON</p>
 <h2 id=3D"SBCTCUCPInterfaceImplementationProcess-TestingtheInterface:">Testing the Interface:</h2>
 <p>These steps are to ensure there is a connection between</p>
-<ol>
+
 <li>Place a datain&lt;TERM&gt;.dat file in the ~/vCal/text_data/ directory. (You can test with just a few classes by manually removing files from the generated file)</li>
 <li>Launch the interface</li>
 <li>Select Export/Import &gt; Batch Export</li>
 <li>Enter the Term Number and click 'Run'</li>
-<li>Check that the following happens<br />
-<ol>
-<li>You receive an email from the <a href=3D"/display/WSW/A+New+SaaS+vCal+Import+Process">SaaS vCal Import Process</a></li>
-<li>vCal files show up in the ~/vCal/requestsave folder</li>
-<li><a href=3D"/display/Series25/Check+for+Import+Problems+via+25Live">Check for Import Problems via 25Live</a></li>
-</ol></li>
-</ol>
+<li>Check that the following happens:</li>
+
+1. You receive an email from the [SaaS vCal Import Process](http://knowledge25.collegenet.com/display/WSW/A+New+SaaS+vCal+Import+Process)
+1. vCal files show up in the ~/vCal/requestsave folder
+1. [Check for Import Problems via 25Live](http://knowledge25.collegenet.com/display/Series25/Check+for+Import+Problems+via+25Live)
+
 <h2 id=3D"SBCTCUCPInterfaceImplementationProcess-ImplementingtheExtractionprogram:">Implementing the Extraction program:</h2>
 <ol>
-<li>Refer to the web.cofig template file</li>
+<li>Download and extract the 25Live.sln</li>
+<li>Drop the web.config in place</li>
 <li>Edit the web.config so to place the datain.dat to the ~/vCal/text_data folder.</li>
 </ol>
 <h2 id=3D"SBCTCUCPInterfaceImplementationProcess-Howthestoredprocedureofthe extractionprogramworks:">How the stored procedure of the extraction program
@@ -301,9 +301,9 @@ cess-ProcessingOption:">Processing Option:</h4>
 <ol>
 <li>Assignment codes are given to placed on classes based on group number<br />
 <ol>
-<li><p>WHEN RoomName IS NULL and GroupNumber =3D 1 THEN 'NSM'</p></li>
+<li><p>WHEN RoomName IS NULL and GroupNumber = 1 THEN 'NSM'</p></li>
 <li><p>WHEN RoomName IS NULL and GroupNumber &lt;&gt; 1 THEN 'WSM'</p></li>
-<li><p>WHEN RoomName IS NOT NULL and Groupnumber =3D 1 THEN 'HSM'</p></li>
+<li><p>WHEN RoomName IS NOT NULL and Groupnumber = 1 THEN 'HSM'</p></li>
 <li><p>WHEN RoomName IS NOT NULL AND GroupNumber &lt;&gt; 1 THEN 'VSM'</p></li>
 </ol></li>
 <li>Assignment codes - for more detail see page 244 of the I interface PDF<br />
