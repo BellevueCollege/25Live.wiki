@@ -196,10 +196,9 @@ s the data to 25Live.</li>
 </ul></li>
 </ul>
 <h2 id=3D"SBCTCUCPInterfaceImplementationProcess-InstallingtheInterface:">Installing the Interface:</h2>
-<p>Download [Series25-SIS Interface v3.4](https://corp.collegenet.com/downloads/r25/v3.34/v_tcsI3.4_Interface.zip)Series25-SIS Interface v.3.4</a> from the software download page of knowledge25.collegenet.com</p>
-<p>Install the interface using these instructions: <a href=3D"/display/Series25/Series25-SIS+Interface+v3.4+Installation+Instructions">Series25-SIS Interface v3.4 Installation Instructions</a></p>
-<h5 id=3D"SBCTCUCPInterfaceImplementationProcess-ThesevaluesarespecifictoUC=
-Pschools">These values are specific to UCP schools</h5>
+<p>Download Series25-SIS Interface v3.4from the software download page of knowledge25.collegenet.com</p>
+<p>Install the interface using these instructions: [Series25-SIS Interface v3.4 Installation Instructions](http://knowledge25.collegenet.com/display/Series25/Series25-SIS+Interface+v3.4+Installation+Instructions)</p>
+These values are specific to UCP schools</h5>
 <ol>
 <li>Enter WebServices URL</li>
 <li>Enter 'requestsave'</li>
