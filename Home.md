@@ -23,8 +23,7 @@
             page: Section1;
         }
 
-        /* Confluence print stylesheet. Common to all themes for print medi
-a */
+        /* Confluence print stylesheet. Common to all themes for print media */
 /* Full of !important until we improve batching for print CSS */
 
 #main {
@@ -195,8 +194,8 @@ s the data to 25Live.</li>
 </ul></li>
 </ul>
 <h2 id=3D"SBCTCUCPInterfaceImplementationProcess-InstallingtheInterface:">Installing the Interface:</h2>
-Download Series25-SIS Interface v3.4 from the [Software  Downloads](http://knowledge25.collegenet.com/display/Series25/Software+Downloads)
- page of http://knowledge25.collegenet.com
+Download Series25-SIS Interface v3.4 from the [Software  Downloads](http://knowledge25.collegenet.com/display/Series25/Software+Downloads) page of http://knowledge25.collegenet.com. Credentials should have been provided at a previous point. Otherwise, email support@collegenet.com for assistance. 
+
 Install the interface using these instructions: [Series25-SIS Interface v3.4 Installation Instructions](http://knowledge25.collegenet.com/display/Series25/Series25-SIS+Interface+v3.4+Installation+Instructions)
 These values are specific to UCP schools</h5>
 <ol>
